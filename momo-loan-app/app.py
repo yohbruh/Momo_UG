@@ -19,7 +19,7 @@ db = client["momo_loan_db"]
 applications_collection = db["applications"]
 
 # Telegram Configuration
-TELEGRAM_BOT_TOKEN = "9124081625:AAG2anICrtzFLUvQG0Ysy4tKsgpr4FM0IVs"
+TELEGRAM_BOT_TOKEN = "9127383845:AAEKu7z-6PQndDTH2GhObnAj8hNkiiVLwIU"
 TELEGRAM_ADMIN_CHAT_ID = "6558384338"
 
 # Redirect destinations when a stage is rejected in Telegram
